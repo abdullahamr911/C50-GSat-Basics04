@@ -1,4 +1,5 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.Security.Cryptography.X509Certificates;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
 {
@@ -20,6 +21,17 @@ namespace C50_GSat_Basics04
             int[,] shelfCopies =new int[2,2]{ { 3, 5 },
                                               { 1, 4 } };
             Console.WriteLine(shelfCopies[1,0]);
+            #endregion
+
+            #region question 3
+            //Write a method called PrintWelcomeMessage that takes no parameters and prints
+            //"Welcome to the Library!".Call it from Main.
+            static void printWelcomeMessage()
+            {
+                Console.WriteLine("Welcome to the Library!");
+            }
+            printWelcomeMessage();
+
             #endregion
 
         }
