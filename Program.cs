@@ -18,9 +18,9 @@ namespace C50_GSat_Basics04
             #region question 2
             //Create a 2x2 multidimensional array int[,] shelfCopies where shelf 0 has 3, 5 copies and
             //shelf 1 has 1, 4 copies.Print the number of copies on shelf 1, slot 0.
-            int[,] shelfCopies =new int[2,2]{ { 3, 5 },
+            int[,] shelfCopies = new int[2, 2]{ { 3, 5 },
                                               { 1, 4 } };
-            Console.WriteLine(shelfCopies[1,0]);
+            Console.WriteLine(shelfCopies[1, 0]);
             #endregion
 
             #region question 3
@@ -54,12 +54,28 @@ namespace C50_GSat_Basics04
                 pages += 50;
             }
 
-                int pages = 400;
-                AddBonusPages(pages);
-                Console.WriteLine(pages);
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine(pages);
 
-                //Output=400
-                //why? because we passed the value of pages not a reference
+            //Output=400
+            //why? because we passed the value of pages not a reference
+            #endregion
+
+            #region question 6
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0].Call it
+            //with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to
+            //see, and why?
+            static void ApplyDiscount(double[] prices)
+            {
+                prices[0] -= 5;
+            }
+            double[] prices2 = { 25.5, 40.0 };
+            ApplyDiscount(prices2); 
+            Console.WriteLine(prices2[0]);
+
+            //Output= 20.5
+            //why? because array is a reference type
             #endregion
 
         }
