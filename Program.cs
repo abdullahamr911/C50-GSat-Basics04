@@ -78,6 +78,20 @@ namespace C50_GSat_Basics04
             //why? because array is a reference type
             #endregion
 
+            #region question 7
+            //Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+            //Call it and print pages afterward. How is the result different from question 5 ?
+            static void AddBonusPagesByRef(ref int pages)
+            {
+                pages += 50;
+            }
+            int pages2 = 400;
+            AddBonusPagesByRef(ref pages2);
+            Console.WriteLine(pages2);
+            #endregion
+            //Output=450
+            //why? because reference type change the original value
+
         }
     }
 }
