@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Reflection;
 using System.Security.Cryptography.X509Certificates;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -108,6 +109,7 @@ namespace C50_GSat_Basics04
             #region question 9
             //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
             //price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
+            //and print the price if found
             static bool TryGetPrice(string title,out double price){
                 if(title == "Clean Code")
                 {
@@ -120,6 +122,17 @@ namespace C50_GSat_Basics04
                     return false;
                 }
             }
+            #endregion
+
+            #region question 10
+            //Write a method PrintBookInfo(string title, int pages = 300) where pages is optional.Call
+            //it once with only a title, and once passing both a title and pages.
+            static void PrintBookInfo(string title,int pages = 300)
+            {
+                Console.WriteLine($"Book title: {title}, Pages: {pages}");
+            }
+            PrintBookInfo("java");
+            PrintBookInfo("python", 500);
             #endregion
 
 
