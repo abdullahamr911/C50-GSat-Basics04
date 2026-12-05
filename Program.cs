@@ -121,9 +121,15 @@ namespace C50_GSat_Basics04
                     price = 0;
                     return false;
                 }
+
+            }
+            double price;
+
+            if (TryGetPrice("Clean Code", out price))
+            {
                 Console.WriteLine(price);
             }
-            
+
             #endregion
 
             #region question 10
