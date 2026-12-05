@@ -143,6 +143,19 @@ namespace C50_GSat_Basics04
             PrintBookInfo(pages:400, title: "c#");
             #endregion
 
+            #region question 12
+            //Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            //Call it with three book titles.
+            static void PrintAllTitles(params string[] titles)
+            {
+                foreach (string title in titles)
+                {
+                    Console.WriteLine($"Book title: {title}");
+                }
+            }
+            PrintAllTitles("C# Programming", "Java Programming", "Python Programming");
+            #endregion
+
 
         }
     }
