@@ -1,4 +1,5 @@
-﻿using System.Security.Cryptography.X509Certificates;
+﻿using System.Drawing;
+using System.Security.Cryptography.X509Certificates;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics04
@@ -90,6 +91,35 @@ namespace C50_GSat_Basics04
             Console.WriteLine(pages2);
             //Output=450
             //why? because reference type change the original value
+            #endregion
+
+            #region question 8
+            //Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+            //new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
+            //afterward.
+            static void ReplaceArray(ref double[] prices)
+            {
+                prices = new double[] { 10.0, 12.5, 15.0 };
+            }
+            ReplaceArray(ref prices2);
+            Console.WriteLine(prices2.Length);
+            #endregion
+
+            #region question 9
+            //Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+            //price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it
+            static bool TryGetPrice(string title,out double price){
+                if(title == "Clean Code")
+                {
+                    price = 25.5;
+                    return true;
+                }
+                else
+                {
+                    price = 0;
+                    return false;
+                }
+            }
             #endregion
 
 
