@@ -34,6 +34,34 @@ namespace C50_GSat_Basics04
 
             #endregion
 
+            #region question 4
+
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title.Call it with
+            //"Clean Code".
+            static void printBookTitle(string title)
+            {
+                Console.WriteLine("Book title: " + title);
+            }
+            printBookTitle("Clean Code");
+            #endregion
+
+            #region question 5
+            //Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            //int pages = 400; and print pages afterward. What do you expect to see, and why?
+
+            static void AddBonusPages(int pages)
+            {
+                pages += 50;
+            }
+
+                int pages = 400;
+                AddBonusPages(pages);
+                Console.WriteLine(pages);
+
+                //Output=400
+                //why? because we passed the value of pages not a reference
+            #endregion
+
         }
     }
 }
