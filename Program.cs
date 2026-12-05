@@ -121,7 +121,9 @@ namespace C50_GSat_Basics04
                     price = 0;
                     return false;
                 }
+                Console.WriteLine(price);
             }
+            
             #endregion
 
             #region question 10
@@ -133,6 +135,12 @@ namespace C50_GSat_Basics04
             }
             PrintBookInfo("java");
             PrintBookInfo("python", 500);
+            #endregion
+
+            #region question 11
+            //Using the PrintBookInfo method from the question above, call it by naming the
+            //parameters, passing pages before title
+            PrintBookInfo(pages:400, title: "c#");
             #endregion
 
 
